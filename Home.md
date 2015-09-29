@@ -1,0 +1,1 @@
+Mink is a scalable cluster computing evaluation/algorithm execution framework which uses the power of cloud computing to process thousands of jobs in parallel. We aim to build a mixed cluster solution which can utilize local computation resources as well as Amazon EC2/S3 resources. 
